@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Loan EMI calculator React component with input validation",
+  "homepage": "https://amanjaiswar28.github.io/loan-emi-calculator/",
   "type": "module",
   "scripts": {
     "dev": "vite",
